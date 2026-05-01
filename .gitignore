@@ -1,0 +1,34 @@
+
+hive-custom/jars/
+# secrets
+.env
+
+# runtime / logs
+airflow/logs/
+*.log
+spark-tmp/
+
+# raw and generated data
+data/raw/
+data/processed/
+data/seaweed-volume1/
+data/seaweed-volume2/
+data/seaweed-volume3/
+data/prometheus/
+mapdata/
+
+# heavy binaries
+hive-custom/jars/
+*.parquet
+*.ndjson
+*.geojson
+*.jar
+*.zip
+*.pptx
+*.pdf
+
+# temp/editor
+*.swp
+*~
+__pycache__/
+*.pyc
